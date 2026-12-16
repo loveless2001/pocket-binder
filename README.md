@@ -1,6 +1,6 @@
 # Pocket Binder
 
-A Pokémon TCG binder that runs entirely in your browser. Photograph a card, confirm the match, and it goes into a pocket.
+A Pokémon TCG binder that runs entirely in your browser. Photograph one card, or up to 9 at once, confirm the matches, and they go into pockets.
 
 **Open it: https://loveless2001.github.io/pocket-binder/**
 
